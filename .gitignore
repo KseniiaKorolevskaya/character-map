@@ -1,0 +1,26 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кеш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Тестирование
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Системные файлы macOS
+.DS_Store
+
+# Переменные окружения
+.env
+
+# Резервные и временные файлы
+*.bak
+*.log
+
+# Настройки редактора
+.vscode/
