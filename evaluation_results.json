@@ -1,0 +1,4159 @@
+{
+  "summary": {
+    "all": {
+      "natasha_raw": {
+        "b3_precision": 0.9791666666666666,
+        "b3_recall": 0.4079861111111111,
+        "b3_f1": 0.5759803921568628,
+        "mention_precision": 0.9791666666666666,
+        "mention_recall": 0.9791666666666666,
+        "mention_f1": 0.9791666666666666,
+        "gold": 96,
+        "pred": 96,
+        "tp": 94,
+        "fp": 2,
+        "fn": 2
+      },
+      "baseline": {
+        "b3_precision": 0.9791666666666666,
+        "b3_recall": 0.44965277777777785,
+        "b3_f1": 0.6162920210611584,
+        "mention_precision": 0.9791666666666666,
+        "mention_recall": 0.9791666666666666,
+        "mention_f1": 0.9791666666666666,
+        "gold": 96,
+        "pred": 96,
+        "tp": 94,
+        "fp": 2,
+        "fn": 2
+      },
+      "ours": {
+        "b3_precision": 0.9587628865979382,
+        "b3_recall": 0.875,
+        "b3_f1": 0.9149683766690091,
+        "mention_precision": 0.979381443298969,
+        "mention_recall": 0.9895833333333334,
+        "mention_f1": 0.9844559585492227,
+        "gold": 96,
+        "pred": 97,
+        "tp": 95,
+        "fp": 2,
+        "fn": 1
+      }
+    },
+    "without_regressions": {
+      "natasha_raw": {
+        "b3_precision": 0.9775280898876404,
+        "b3_recall": 0.4053030303030303,
+        "b3_f1": 0.5730202209842725,
+        "mention_precision": 0.9775280898876404,
+        "mention_recall": 0.9886363636363636,
+        "mention_f1": 0.983050847457627,
+        "gold": 88,
+        "pred": 89,
+        "tp": 87,
+        "fp": 2,
+        "fn": 1
+      },
+      "baseline": {
+        "b3_precision": 0.9775280898876404,
+        "b3_recall": 0.45075757575757575,
+        "b3_f1": 0.6170028904317769,
+        "mention_precision": 0.9775280898876404,
+        "mention_recall": 0.9886363636363636,
+        "mention_f1": 0.983050847457627,
+        "gold": 88,
+        "pred": 89,
+        "tp": 87,
+        "fp": 2,
+        "fn": 1
+      },
+      "ours": {
+        "b3_precision": 0.9550561797752809,
+        "b3_recall": 0.8636363636363636,
+        "b3_f1": 0.9070485818590284,
+        "mention_precision": 0.9775280898876404,
+        "mention_recall": 0.9886363636363636,
+        "mention_f1": 0.983050847457627,
+        "gold": 88,
+        "pred": 89,
+        "tp": 87,
+        "fp": 2,
+        "fn": 1
+      }
+    },
+    "literary": {
+      "natasha_raw": {
+        "b3_precision": 0.8571428571428571,
+        "b3_recall": 0.8571428571428571,
+        "b3_f1": 0.8571428571428571,
+        "mention_precision": 0.8571428571428571,
+        "mention_recall": 0.8571428571428571,
+        "mention_f1": 0.8571428571428571,
+        "gold": 7,
+        "pred": 7,
+        "tp": 6,
+        "fp": 1,
+        "fn": 1
+      },
+      "baseline": {
+        "b3_precision": 0.8571428571428571,
+        "b3_recall": 0.8571428571428571,
+        "b3_f1": 0.8571428571428571,
+        "mention_precision": 0.8571428571428571,
+        "mention_recall": 0.8571428571428571,
+        "mention_f1": 0.8571428571428571,
+        "gold": 7,
+        "pred": 7,
+        "tp": 6,
+        "fp": 1,
+        "fn": 1
+      },
+      "ours": {
+        "b3_precision": 0.8571428571428571,
+        "b3_recall": 0.8571428571428571,
+        "b3_f1": 0.8571428571428571,
+        "mention_precision": 0.8571428571428571,
+        "mention_recall": 0.8571428571428571,
+        "mention_f1": 0.8571428571428571,
+        "gold": 7,
+        "pred": 7,
+        "tp": 6,
+        "fp": 1,
+        "fn": 1
+      }
+    }
+  },
+  "documents": [
+    {
+      "id": "01",
+      "topic": "Регрессионный пример: падежи и уменьшительные имена",
+      "text": "Родион Раскольников встретил Соню Мармеладову. Соня посмотрела на Раскольникова. Родя рассказал ей о своей встрече с Разумихиным.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Родион Раскольников",
+          "start": 0,
+          "end": 19
+        },
+        {
+          "character_id": "2",
+          "text": "Соню Мармеладову",
+          "start": 29,
+          "end": 45
+        },
+        {
+          "character_id": "2",
+          "text": "Соня",
+          "start": 47,
+          "end": 51
+        },
+        {
+          "character_id": "1",
+          "text": "Раскольникова",
+          "start": 66,
+          "end": 79
+        },
+        {
+          "character_id": "1",
+          "text": "Родя",
+          "start": 81,
+          "end": 85
+        },
+        {
+          "character_id": "3",
+          "text": "Разумихиным",
+          "start": 117,
+          "end": 128
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.5,
+            "b3_f1": 0.6666666666666666,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Родион Раскольников",
+              "start": 0,
+              "end": 19,
+              "character_id": "родион раскольников"
+            },
+            {
+              "text": "Соню Мармеладову",
+              "start": 29,
+              "end": 45,
+              "character_id": "соню мармеладову"
+            },
+            {
+              "text": "Соня",
+              "start": 47,
+              "end": 51,
+              "character_id": "соня"
+            },
+            {
+              "text": "Раскольникова",
+              "start": 66,
+              "end": 79,
+              "character_id": "раскольникова"
+            },
+            {
+              "text": "Родя",
+              "start": 81,
+              "end": 85,
+              "character_id": "родя"
+            },
+            {
+              "text": "Разумихиным",
+              "start": 117,
+              "end": 128,
+              "character_id": "разумихиным"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1",
+            "2"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.5,
+            "b3_f1": 0.6666666666666666,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Родион Раскольников",
+              "start": 0,
+              "end": 19,
+              "character_id": "родион раскольников"
+            },
+            {
+              "text": "Соню Мармеладову",
+              "start": 29,
+              "end": 45,
+              "character_id": "соню мармеладову"
+            },
+            {
+              "text": "Соня",
+              "start": 47,
+              "end": 51,
+              "character_id": "соня"
+            },
+            {
+              "text": "Раскольникова",
+              "start": 66,
+              "end": 79,
+              "character_id": "раскольников"
+            },
+            {
+              "text": "Родя",
+              "start": 81,
+              "end": 85,
+              "character_id": "родя"
+            },
+            {
+              "text": "Разумихиным",
+              "start": 117,
+              "end": 128,
+              "character_id": "разумихин"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1",
+            "2"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 1.0,
+            "b3_f1": 1.0,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Родион Раскольников",
+              "start": 0,
+              "end": 19,
+              "character_id": 0,
+              "canonical_name": "Родион Раскольников"
+            },
+            {
+              "text": "Раскольникова",
+              "start": 66,
+              "end": 79,
+              "character_id": 0,
+              "canonical_name": "Родион Раскольников"
+            },
+            {
+              "text": "Родя",
+              "start": 81,
+              "end": 85,
+              "character_id": 0,
+              "canonical_name": "Родион Раскольников"
+            },
+            {
+              "text": "Соню Мармеладову",
+              "start": 29,
+              "end": 45,
+              "character_id": 1,
+              "canonical_name": "Софья Мармеладова"
+            },
+            {
+              "text": "Соня",
+              "start": 47,
+              "end": 51,
+              "character_id": 1,
+              "canonical_name": "Софья Мармеладова"
+            },
+            {
+              "text": "Разумихиным",
+              "start": 117,
+              "end": 128,
+              "character_id": 2,
+              "canonical_name": "Разумихин"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "02",
+      "topic": "Регрессионный пример: пропуск повторного имени",
+      "text": "Соня Мармеладова вошла в комнату. Соня села у окна.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Соня Мармеладова",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "character_id": "1",
+          "text": "Соня",
+          "start": 34,
+          "end": 38
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.25,
+            "b3_f1": 0.4,
+            "mention_precision": 1.0,
+            "mention_recall": 0.5,
+            "mention_f1": 0.6666666666666666,
+            "gold": 2,
+            "pred": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 1
+          },
+          "predicted": [
+            {
+              "text": "Соня Мармеладова",
+              "start": 0,
+              "end": 16,
+              "character_id": "соня мармеладова"
+            }
+          ],
+          "missed": [
+            {
+              "start": 34,
+              "end": 38,
+              "text": "Соня",
+              "character_id": "1"
+            }
+          ],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.25,
+            "b3_f1": 0.4,
+            "mention_precision": 1.0,
+            "mention_recall": 0.5,
+            "mention_f1": 0.6666666666666666,
+            "gold": 2,
+            "pred": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 1
+          },
+          "predicted": [
+            {
+              "text": "Соня Мармеладова",
+              "start": 0,
+              "end": 16,
+              "character_id": "соня мармеладова"
+            }
+          ],
+          "missed": [
+            {
+              "start": 34,
+              "end": 38,
+              "text": "Соня",
+              "character_id": "1"
+            }
+          ],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 1.0,
+            "b3_f1": 1.0,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 2,
+            "pred": 2,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Соня Мармеладова",
+              "start": 0,
+              "end": 16,
+              "character_id": 0,
+              "canonical_name": "Софья Мармеладова"
+            },
+            {
+              "text": "Соня",
+              "start": 34,
+              "end": 38,
+              "character_id": 0,
+              "canonical_name": "Софья Мармеладова"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "03",
+      "topic": "Мужские фамилии",
+      "text": "Алексей Морозов вернулся домой после долгой поездки. Николай Волков ждал его у ворот. Морозов передал Волкову письмо. Вечером Алексей и Николай отправились к реке.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Алексей Морозов",
+          "start": 0,
+          "end": 15
+        },
+        {
+          "character_id": "2",
+          "text": "Николай Волков",
+          "start": 53,
+          "end": 67
+        },
+        {
+          "character_id": "1",
+          "text": "Морозов",
+          "start": 86,
+          "end": 93
+        },
+        {
+          "character_id": "2",
+          "text": "Волкову",
+          "start": 102,
+          "end": 109
+        },
+        {
+          "character_id": "1",
+          "text": "Алексей",
+          "start": 126,
+          "end": 133
+        },
+        {
+          "character_id": "2",
+          "text": "Николай",
+          "start": 136,
+          "end": 143
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Алексей Морозов",
+              "start": 0,
+              "end": 15,
+              "character_id": "алексей морозов"
+            },
+            {
+              "text": "Николай Волков",
+              "start": 53,
+              "end": 67,
+              "character_id": "николай волков"
+            },
+            {
+              "text": "Морозов",
+              "start": 86,
+              "end": 93,
+              "character_id": "морозов"
+            },
+            {
+              "text": "Волкову",
+              "start": 102,
+              "end": 109,
+              "character_id": "волкову"
+            },
+            {
+              "text": "Алексей",
+              "start": 126,
+              "end": 133,
+              "character_id": "алексей"
+            },
+            {
+              "text": "Николай",
+              "start": 136,
+              "end": 143,
+              "character_id": "николай"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Алексей Морозов",
+              "start": 0,
+              "end": 15,
+              "character_id": "алексей морозов"
+            },
+            {
+              "text": "Николай Волков",
+              "start": 53,
+              "end": 67,
+              "character_id": "николай волков"
+            },
+            {
+              "text": "Морозов",
+              "start": 86,
+              "end": 93,
+              "character_id": "морозов"
+            },
+            {
+              "text": "Волкову",
+              "start": 102,
+              "end": 109,
+              "character_id": "волков"
+            },
+            {
+              "text": "Алексей",
+              "start": 126,
+              "end": 133,
+              "character_id": "алексей"
+            },
+            {
+              "text": "Николай",
+              "start": 136,
+              "end": 143,
+              "character_id": "николай"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 1.0,
+            "b3_f1": 1.0,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Алексей Морозов",
+              "start": 0,
+              "end": 15,
+              "character_id": 0,
+              "canonical_name": "Алексей Морозов"
+            },
+            {
+              "text": "Морозов",
+              "start": 86,
+              "end": 93,
+              "character_id": 0,
+              "canonical_name": "Алексей Морозов"
+            },
+            {
+              "text": "Алексей",
+              "start": 126,
+              "end": 133,
+              "character_id": 0,
+              "canonical_name": "Алексей Морозов"
+            },
+            {
+              "text": "Николай Волков",
+              "start": 53,
+              "end": 67,
+              "character_id": 1,
+              "canonical_name": "Николай Волков"
+            },
+            {
+              "text": "Волкову",
+              "start": 102,
+              "end": 109,
+              "character_id": 1,
+              "canonical_name": "Николай Волков"
+            },
+            {
+              "text": "Николай",
+              "start": 136,
+              "end": 143,
+              "character_id": 1,
+              "canonical_name": "Николай Волков"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "04",
+      "topic": "Женские фамилии",
+      "text": "Елена Смирнова попросила Ольгу Кузнецову принести книги. Кузнецова оставила их на столе Смирновой. Вскоре Елена поблагодарила Ольгу за помощь.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Елена Смирнова",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "character_id": "2",
+          "text": "Ольгу Кузнецову",
+          "start": 25,
+          "end": 40
+        },
+        {
+          "character_id": "2",
+          "text": "Кузнецова",
+          "start": 57,
+          "end": 66
+        },
+        {
+          "character_id": "1",
+          "text": "Смирновой",
+          "start": 88,
+          "end": 97
+        },
+        {
+          "character_id": "1",
+          "text": "Елена",
+          "start": 106,
+          "end": 111
+        },
+        {
+          "character_id": "2",
+          "text": "Ольгу",
+          "start": 126,
+          "end": 131
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Елена Смирнова",
+              "start": 0,
+              "end": 14,
+              "character_id": "елена смирнова"
+            },
+            {
+              "text": "Ольгу Кузнецову",
+              "start": 25,
+              "end": 40,
+              "character_id": "ольгу кузнецову"
+            },
+            {
+              "text": "Кузнецова",
+              "start": 57,
+              "end": 66,
+              "character_id": "кузнецова"
+            },
+            {
+              "text": "Смирновой",
+              "start": 88,
+              "end": 97,
+              "character_id": "смирновой"
+            },
+            {
+              "text": "Елена",
+              "start": 106,
+              "end": 111,
+              "character_id": "елена"
+            },
+            {
+              "text": "Ольгу",
+              "start": 126,
+              "end": 131,
+              "character_id": "ольгу"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1",
+            "2"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Елена Смирнова",
+              "start": 0,
+              "end": 14,
+              "character_id": "елена смирнова"
+            },
+            {
+              "text": "Ольгу Кузнецову",
+              "start": 25,
+              "end": 40,
+              "character_id": "ольга кузнецова"
+            },
+            {
+              "text": "Кузнецова",
+              "start": 57,
+              "end": 66,
+              "character_id": "кузнецова"
+            },
+            {
+              "text": "Смирновой",
+              "start": 88,
+              "end": 97,
+              "character_id": "смирнова"
+            },
+            {
+              "text": "Елена",
+              "start": 106,
+              "end": 111,
+              "character_id": "елена"
+            },
+            {
+              "text": "Ольгу",
+              "start": 126,
+              "end": 131,
+              "character_id": "ольга"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1",
+            "2"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 1.0,
+            "b3_f1": 1.0,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Елена Смирнова",
+              "start": 0,
+              "end": 14,
+              "character_id": 0,
+              "canonical_name": "Елена Смирнова"
+            },
+            {
+              "text": "Смирновой",
+              "start": 88,
+              "end": 97,
+              "character_id": 0,
+              "canonical_name": "Елена Смирнова"
+            },
+            {
+              "text": "Елена",
+              "start": 106,
+              "end": 111,
+              "character_id": 0,
+              "canonical_name": "Елена Смирнова"
+            },
+            {
+              "text": "Ольгу Кузнецову",
+              "start": 25,
+              "end": 40,
+              "character_id": 1,
+              "canonical_name": "Ольга Кузнецова"
+            },
+            {
+              "text": "Кузнецова",
+              "start": 57,
+              "end": 66,
+              "character_id": 1,
+              "canonical_name": "Ольга Кузнецова"
+            },
+            {
+              "text": "Ольгу",
+              "start": 126,
+              "end": 131,
+              "character_id": 1,
+              "canonical_name": "Ольга Кузнецова"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "05",
+      "topic": "Имя и отчество",
+      "text": "Сергей Павлович Орлов остановился у окна. Вера Андреевна читала письмо. Сергей Павлович попросил Веру Андреевну прочесть его вслух. Орлов задумался.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Сергей Павлович Орлов",
+          "start": 0,
+          "end": 21
+        },
+        {
+          "character_id": "2",
+          "text": "Вера Андреевна",
+          "start": 42,
+          "end": 56
+        },
+        {
+          "character_id": "1",
+          "text": "Сергей Павлович",
+          "start": 72,
+          "end": 87
+        },
+        {
+          "character_id": "2",
+          "text": "Веру Андреевну",
+          "start": 97,
+          "end": 111
+        },
+        {
+          "character_id": "1",
+          "text": "Орлов",
+          "start": 132,
+          "end": 137
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.4,
+            "b3_f1": 0.5714285714285715,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 5,
+            "pred": 5,
+            "tp": 5,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Сергей Павлович Орлов",
+              "start": 0,
+              "end": 21,
+              "character_id": "сергей павлович орлов"
+            },
+            {
+              "text": "Вера Андреевна",
+              "start": 42,
+              "end": 56,
+              "character_id": "вера андреевна"
+            },
+            {
+              "text": "Сергей Павлович",
+              "start": 72,
+              "end": 87,
+              "character_id": "сергей павлович"
+            },
+            {
+              "text": "Веру Андреевну",
+              "start": 97,
+              "end": 111,
+              "character_id": "веру андреевну"
+            },
+            {
+              "text": "Орлов",
+              "start": 132,
+              "end": 137,
+              "character_id": "орлов"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.4,
+            "b3_f1": 0.5714285714285715,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 5,
+            "pred": 5,
+            "tp": 5,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Сергей Павлович Орлов",
+              "start": 0,
+              "end": 21,
+              "character_id": "сергей павлович орлов"
+            },
+            {
+              "text": "Вера Андреевна",
+              "start": 42,
+              "end": 56,
+              "character_id": "вера андреевна"
+            },
+            {
+              "text": "Сергей Павлович",
+              "start": 72,
+              "end": 87,
+              "character_id": "сергей павлович"
+            },
+            {
+              "text": "Веру Андреевну",
+              "start": 97,
+              "end": 111,
+              "character_id": "вера андреевну"
+            },
+            {
+              "text": "Орлов",
+              "start": 132,
+              "end": 137,
+              "character_id": "орлов"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.8,
+            "b3_f1": 0.888888888888889,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 5,
+            "pred": 5,
+            "tp": 5,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Сергей Павлович Орлов",
+              "start": 0,
+              "end": 21,
+              "character_id": 0,
+              "canonical_name": "Сергей Павлович Орлов"
+            },
+            {
+              "text": "Сергей Павлович",
+              "start": 72,
+              "end": 87,
+              "character_id": 0,
+              "canonical_name": "Сергей Павлович Орлов"
+            },
+            {
+              "text": "Орлов",
+              "start": 132,
+              "end": 137,
+              "character_id": 0,
+              "canonical_name": "Сергей Павлович Орлов"
+            },
+            {
+              "text": "Вера Андреевна",
+              "start": 42,
+              "end": 56,
+              "character_id": 1,
+              "canonical_name": "Вера Андреевна"
+            },
+            {
+              "text": "Веру Андреевну",
+              "start": 97,
+              "end": 111,
+              "character_id": 2,
+              "canonical_name": "Вера Андреевну"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2"
+          ],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "06",
+      "topic": "Тёзки с явным контекстом",
+      "text": "Иван Петров и Иван Сидоров учились вместе. Петров остался в городе, а Сидоров уехал. В письме Иван Петров попросил Сидорова прислать фотографии.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Иван Петров",
+          "start": 0,
+          "end": 11
+        },
+        {
+          "character_id": "2",
+          "text": "Иван Сидоров",
+          "start": 14,
+          "end": 26
+        },
+        {
+          "character_id": "1",
+          "text": "Петров",
+          "start": 43,
+          "end": 49
+        },
+        {
+          "character_id": "2",
+          "text": "Сидоров",
+          "start": 70,
+          "end": 77
+        },
+        {
+          "character_id": "1",
+          "text": "Иван Петров",
+          "start": 94,
+          "end": 105
+        },
+        {
+          "character_id": "2",
+          "text": "Сидорова",
+          "start": 115,
+          "end": 123
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.4444444444444444,
+            "b3_f1": 0.6153846153846153,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Иван Петров",
+              "start": 0,
+              "end": 11,
+              "character_id": "иван петров"
+            },
+            {
+              "text": "Иван Сидоров",
+              "start": 14,
+              "end": 26,
+              "character_id": "иван сидоров"
+            },
+            {
+              "text": "Петров",
+              "start": 43,
+              "end": 49,
+              "character_id": "петров"
+            },
+            {
+              "text": "Сидоров",
+              "start": 70,
+              "end": 77,
+              "character_id": "сидоров"
+            },
+            {
+              "text": "Иван Петров",
+              "start": 94,
+              "end": 105,
+              "character_id": "иван петров"
+            },
+            {
+              "text": "Сидорова",
+              "start": 115,
+              "end": 123,
+              "character_id": "сидорова"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.5555555555555555,
+            "b3_f1": 0.7142857142857143,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Иван Петров",
+              "start": 0,
+              "end": 11,
+              "character_id": "иван петров"
+            },
+            {
+              "text": "Иван Сидоров",
+              "start": 14,
+              "end": 26,
+              "character_id": "иван сидоров"
+            },
+            {
+              "text": "Петров",
+              "start": 43,
+              "end": 49,
+              "character_id": "петров"
+            },
+            {
+              "text": "Сидоров",
+              "start": 70,
+              "end": 77,
+              "character_id": "сидоров"
+            },
+            {
+              "text": "Иван Петров",
+              "start": 94,
+              "end": 105,
+              "character_id": "иван петров"
+            },
+            {
+              "text": "Сидорова",
+              "start": 115,
+              "end": 123,
+              "character_id": "сидоров"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 1.0,
+            "b3_f1": 1.0,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Иван Петров",
+              "start": 0,
+              "end": 11,
+              "character_id": 0,
+              "canonical_name": "Иван Петров"
+            },
+            {
+              "text": "Петров",
+              "start": 43,
+              "end": 49,
+              "character_id": 0,
+              "canonical_name": "Иван Петров"
+            },
+            {
+              "text": "Иван Петров",
+              "start": 94,
+              "end": 105,
+              "character_id": 0,
+              "canonical_name": "Иван Петров"
+            },
+            {
+              "text": "Иван Сидоров",
+              "start": 14,
+              "end": 26,
+              "character_id": 1,
+              "canonical_name": "Иван Сидоров"
+            },
+            {
+              "text": "Сидоров",
+              "start": 70,
+              "end": 77,
+              "character_id": 1,
+              "canonical_name": "Иван Сидоров"
+            },
+            {
+              "text": "Сидорова",
+              "start": 115,
+              "end": 123,
+              "character_id": 1,
+              "canonical_name": "Иван Сидоров"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "07",
+      "topic": "Неоднозначное имя с разрешением по контексту",
+      "text": "Иван Петров остался в комнате один, а Иван Сидоров вышел на улицу. Оставшись один, Иван закрыл дверь и сел у окна. Позже Сидоров вернулся.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Иван Петров",
+          "start": 0,
+          "end": 11
+        },
+        {
+          "character_id": "2",
+          "text": "Иван Сидоров",
+          "start": 38,
+          "end": 50
+        },
+        {
+          "character_id": "1",
+          "text": "Иван",
+          "start": 83,
+          "end": 87
+        },
+        {
+          "character_id": "2",
+          "text": "Сидоров",
+          "start": 121,
+          "end": 128
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.5,
+            "b3_f1": 0.6666666666666666,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 4,
+            "pred": 4,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Иван Петров",
+              "start": 0,
+              "end": 11,
+              "character_id": "иван петров"
+            },
+            {
+              "text": "Иван Сидоров",
+              "start": 38,
+              "end": 50,
+              "character_id": "иван сидоров"
+            },
+            {
+              "text": "Иван",
+              "start": 83,
+              "end": 87,
+              "character_id": "иван"
+            },
+            {
+              "text": "Сидоров",
+              "start": 121,
+              "end": 128,
+              "character_id": "сидоров"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.5,
+            "b3_f1": 0.6666666666666666,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 4,
+            "pred": 4,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Иван Петров",
+              "start": 0,
+              "end": 11,
+              "character_id": "иван петров"
+            },
+            {
+              "text": "Иван Сидоров",
+              "start": 38,
+              "end": 50,
+              "character_id": "иван сидоров"
+            },
+            {
+              "text": "Иван",
+              "start": 83,
+              "end": 87,
+              "character_id": "иван"
+            },
+            {
+              "text": "Сидоров",
+              "start": 121,
+              "end": 128,
+              "character_id": "сидоров"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.75,
+            "b3_f1": 0.8571428571428571,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 4,
+            "pred": 4,
+            "tp": 4,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Иван Сидоров",
+              "start": 38,
+              "end": 50,
+              "character_id": 0,
+              "canonical_name": "Иван Сидоров"
+            },
+            {
+              "text": "Сидоров",
+              "start": 121,
+              "end": 128,
+              "character_id": 0,
+              "canonical_name": "Иван Сидоров"
+            },
+            {
+              "text": "Иван",
+              "start": 83,
+              "end": 87,
+              "character_id": 1,
+              "canonical_name": "Иван"
+            },
+            {
+              "text": "Иван Петров",
+              "start": 0,
+              "end": 11,
+              "character_id": 2,
+              "canonical_name": "Иван Петров"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1"
+          ],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "08",
+      "topic": "Одинаковые фамилии, разные персонажи",
+      "text": "Андрей Соколов и Мария Соколова жили в соседних домах. Соколов встретил Соколову на лестнице. Мария рассказала Андрею о новой работе.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Андрей Соколов",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "character_id": "2",
+          "text": "Мария Соколова",
+          "start": 17,
+          "end": 31
+        },
+        {
+          "character_id": "1",
+          "text": "Соколов",
+          "start": 55,
+          "end": 62
+        },
+        {
+          "character_id": "2",
+          "text": "Соколову",
+          "start": 72,
+          "end": 80
+        },
+        {
+          "character_id": "2",
+          "text": "Мария",
+          "start": 94,
+          "end": 99
+        },
+        {
+          "character_id": "1",
+          "text": "Андрею",
+          "start": 111,
+          "end": 117
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Андрей Соколов",
+              "start": 0,
+              "end": 14,
+              "character_id": "андрей соколов"
+            },
+            {
+              "text": "Мария Соколова",
+              "start": 17,
+              "end": 31,
+              "character_id": "мария соколова"
+            },
+            {
+              "text": "Соколов",
+              "start": 55,
+              "end": 62,
+              "character_id": "соколов"
+            },
+            {
+              "text": "Соколову",
+              "start": 72,
+              "end": 80,
+              "character_id": "соколову"
+            },
+            {
+              "text": "Мария",
+              "start": 94,
+              "end": 99,
+              "character_id": "мария"
+            },
+            {
+              "text": "Андрею",
+              "start": 111,
+              "end": 117,
+              "character_id": "андрею"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1",
+            "2"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Андрей Соколов",
+              "start": 0,
+              "end": 14,
+              "character_id": "андрей соколов"
+            },
+            {
+              "text": "Мария Соколова",
+              "start": 17,
+              "end": 31,
+              "character_id": "мария соколова"
+            },
+            {
+              "text": "Соколов",
+              "start": 55,
+              "end": 62,
+              "character_id": "соколов"
+            },
+            {
+              "text": "Соколову",
+              "start": 72,
+              "end": 80,
+              "character_id": "соколову"
+            },
+            {
+              "text": "Мария",
+              "start": 94,
+              "end": 99,
+              "character_id": "мария"
+            },
+            {
+              "text": "Андрею",
+              "start": 111,
+              "end": 117,
+              "character_id": "андрей"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1",
+            "2"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 0.75,
+            "b3_recall": 0.7777777777777778,
+            "b3_f1": 0.7636363636363638,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Андрей Соколов",
+              "start": 0,
+              "end": 14,
+              "character_id": 0,
+              "canonical_name": "Андрей Соколов"
+            },
+            {
+              "text": "Соколов",
+              "start": 55,
+              "end": 62,
+              "character_id": 0,
+              "canonical_name": "Андрей Соколов"
+            },
+            {
+              "text": "Соколову",
+              "start": 72,
+              "end": 80,
+              "character_id": 0,
+              "canonical_name": "Андрей Соколов"
+            },
+            {
+              "text": "Андрею",
+              "start": 111,
+              "end": 117,
+              "character_id": 0,
+              "canonical_name": "Андрей Соколов"
+            },
+            {
+              "text": "Мария Соколова",
+              "start": 17,
+              "end": 31,
+              "character_id": 1,
+              "canonical_name": "Мария Соколова"
+            },
+            {
+              "text": "Мария",
+              "start": 94,
+              "end": 99,
+              "character_id": 1,
+              "canonical_name": "Мария Соколова"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2"
+          ],
+          "merged_pred_clusters": [
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "09",
+      "topic": "Уменьшительные имена из словаря",
+      "text": "Пётр Лебедев встретил Марию Фёдорову в саду. Петя передал Маше букет. Маша улыбнулась, а Лебедев поправил шляпу.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Пётр Лебедев",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "character_id": "2",
+          "text": "Марию Фёдорову",
+          "start": 22,
+          "end": 36
+        },
+        {
+          "character_id": "1",
+          "text": "Петя",
+          "start": 45,
+          "end": 49
+        },
+        {
+          "character_id": "2",
+          "text": "Маше",
+          "start": 58,
+          "end": 62
+        },
+        {
+          "character_id": "2",
+          "text": "Маша",
+          "start": 70,
+          "end": 74
+        },
+        {
+          "character_id": "1",
+          "text": "Лебедев",
+          "start": 89,
+          "end": 96
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Пётр Лебедев",
+              "start": 0,
+              "end": 12,
+              "character_id": "пётр лебедев"
+            },
+            {
+              "text": "Марию Фёдорову",
+              "start": 22,
+              "end": 36,
+              "character_id": "марию фёдорову"
+            },
+            {
+              "text": "Петя",
+              "start": 45,
+              "end": 49,
+              "character_id": "петя"
+            },
+            {
+              "text": "Маше",
+              "start": 58,
+              "end": 62,
+              "character_id": "маше"
+            },
+            {
+              "text": "Маша",
+              "start": 70,
+              "end": 74,
+              "character_id": "маша"
+            },
+            {
+              "text": "Лебедев",
+              "start": 89,
+              "end": 96,
+              "character_id": "лебедев"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1",
+            "2"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.4444444444444444,
+            "b3_f1": 0.6153846153846153,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Пётр Лебедев",
+              "start": 0,
+              "end": 12,
+              "character_id": "петр лебедев"
+            },
+            {
+              "text": "Марию Фёдорову",
+              "start": 22,
+              "end": 36,
+              "character_id": "мария федорову"
+            },
+            {
+              "text": "Петя",
+              "start": 45,
+              "end": 49,
+              "character_id": "петя"
+            },
+            {
+              "text": "Маше",
+              "start": 58,
+              "end": 62,
+              "character_id": "маша"
+            },
+            {
+              "text": "Маша",
+              "start": 70,
+              "end": 74,
+              "character_id": "маша"
+            },
+            {
+              "text": "Лебедев",
+              "start": 89,
+              "end": 96,
+              "character_id": "лебедев"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1",
+            "2"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 1.0,
+            "b3_f1": 1.0,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Марию Фёдорову",
+              "start": 22,
+              "end": 36,
+              "character_id": 0,
+              "canonical_name": "Мария Фёдорова"
+            },
+            {
+              "text": "Маше",
+              "start": 58,
+              "end": 62,
+              "character_id": 0,
+              "canonical_name": "Мария Фёдорова"
+            },
+            {
+              "text": "Маша",
+              "start": 70,
+              "end": 74,
+              "character_id": 0,
+              "canonical_name": "Мария Фёдорова"
+            },
+            {
+              "text": "Пётр Лебедев",
+              "start": 0,
+              "end": 12,
+              "character_id": 1,
+              "canonical_name": "Пётр Лебедев"
+            },
+            {
+              "text": "Петя",
+              "start": 45,
+              "end": 49,
+              "character_id": 1,
+              "canonical_name": "Пётр Лебедев"
+            },
+            {
+              "text": "Лебедев",
+              "start": 89,
+              "end": 96,
+              "character_id": 1,
+              "canonical_name": "Пётр Лебедев"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "10",
+      "topic": "Уменьшительные имена вне словаря",
+      "text": "Екатерина Белова ждала сестру Наталью Белову. Катя увидела Наташу у ворот. Наталья помахала Кате рукой.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Екатерина Белова",
+          "start": 0,
+          "end": 16
+        },
+        {
+          "character_id": "2",
+          "text": "Наталью Белову",
+          "start": 30,
+          "end": 44
+        },
+        {
+          "character_id": "1",
+          "text": "Катя",
+          "start": 46,
+          "end": 50
+        },
+        {
+          "character_id": "2",
+          "text": "Наташу",
+          "start": 59,
+          "end": 65
+        },
+        {
+          "character_id": "2",
+          "text": "Наталья",
+          "start": 75,
+          "end": 82
+        },
+        {
+          "character_id": "1",
+          "text": "Кате",
+          "start": 92,
+          "end": 96
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Екатерина Белова",
+              "start": 0,
+              "end": 16,
+              "character_id": "екатерина белова"
+            },
+            {
+              "text": "Наталью Белову",
+              "start": 30,
+              "end": 44,
+              "character_id": "наталью белову"
+            },
+            {
+              "text": "Катя",
+              "start": 46,
+              "end": 50,
+              "character_id": "катя"
+            },
+            {
+              "text": "Наташу",
+              "start": 59,
+              "end": 65,
+              "character_id": "наташу"
+            },
+            {
+              "text": "Наталья",
+              "start": 75,
+              "end": 82,
+              "character_id": "наталья"
+            },
+            {
+              "text": "Кате",
+              "start": 92,
+              "end": 96,
+              "character_id": "кате"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.4444444444444444,
+            "b3_f1": 0.6153846153846153,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Екатерина Белова",
+              "start": 0,
+              "end": 16,
+              "character_id": "екатерина белова"
+            },
+            {
+              "text": "Наталью Белову",
+              "start": 30,
+              "end": 44,
+              "character_id": "наталья белова"
+            },
+            {
+              "text": "Катя",
+              "start": 46,
+              "end": 50,
+              "character_id": "катя"
+            },
+            {
+              "text": "Наташу",
+              "start": 59,
+              "end": 65,
+              "character_id": "наташу"
+            },
+            {
+              "text": "Наталья",
+              "start": 75,
+              "end": 82,
+              "character_id": "наталья"
+            },
+            {
+              "text": "Кате",
+              "start": 92,
+              "end": 96,
+              "character_id": "катя"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.5555555555555555,
+            "b3_f1": 0.7142857142857143,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Катя",
+              "start": 46,
+              "end": 50,
+              "character_id": 0,
+              "canonical_name": "Катя"
+            },
+            {
+              "text": "Кате",
+              "start": 92,
+              "end": 96,
+              "character_id": 0,
+              "canonical_name": "Катя"
+            },
+            {
+              "text": "Наталью Белову",
+              "start": 30,
+              "end": 44,
+              "character_id": 1,
+              "canonical_name": "Наталья Белова"
+            },
+            {
+              "text": "Наталья",
+              "start": 75,
+              "end": 82,
+              "character_id": 1,
+              "canonical_name": "Наталья Белова"
+            },
+            {
+              "text": "Екатерина Белова",
+              "start": 0,
+              "end": 16,
+              "character_id": 2,
+              "canonical_name": "Екатерина Белова"
+            },
+            {
+              "text": "Наташу",
+              "start": 59,
+              "end": 65,
+              "character_id": 3,
+              "canonical_name": "Наташу"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "11",
+      "topic": "Неоднозначное уменьшительное имя",
+      "text": "Александр Романов поздоровался с Александрой Никитиной. Когда Никитина ушла, Саша остался ждать автобус. Романов посмотрел на часы.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Александр Романов",
+          "start": 0,
+          "end": 17
+        },
+        {
+          "character_id": "2",
+          "text": "Александрой Никитиной",
+          "start": 33,
+          "end": 54
+        },
+        {
+          "character_id": "2",
+          "text": "Никитина",
+          "start": 62,
+          "end": 70
+        },
+        {
+          "character_id": "1",
+          "text": "Саша",
+          "start": 77,
+          "end": 81
+        },
+        {
+          "character_id": "1",
+          "text": "Романов",
+          "start": 105,
+          "end": 112
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.4,
+            "b3_f1": 0.5714285714285715,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 5,
+            "pred": 5,
+            "tp": 5,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Александр Романов",
+              "start": 0,
+              "end": 17,
+              "character_id": "александр романов"
+            },
+            {
+              "text": "Александрой Никитиной",
+              "start": 33,
+              "end": 54,
+              "character_id": "александрой никитиной"
+            },
+            {
+              "text": "Никитина",
+              "start": 62,
+              "end": 70,
+              "character_id": "никитина"
+            },
+            {
+              "text": "Саша",
+              "start": 77,
+              "end": 81,
+              "character_id": "саша"
+            },
+            {
+              "text": "Романов",
+              "start": 105,
+              "end": 112,
+              "character_id": "романов"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1",
+            "2"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.4,
+            "b3_f1": 0.5714285714285715,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 5,
+            "pred": 5,
+            "tp": 5,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Александр Романов",
+              "start": 0,
+              "end": 17,
+              "character_id": "александр романов"
+            },
+            {
+              "text": "Александрой Никитиной",
+              "start": 33,
+              "end": 54,
+              "character_id": "александра никитина"
+            },
+            {
+              "text": "Никитина",
+              "start": 62,
+              "end": 70,
+              "character_id": "никитина"
+            },
+            {
+              "text": "Саша",
+              "start": 77,
+              "end": 81,
+              "character_id": "саша"
+            },
+            {
+              "text": "Романов",
+              "start": 105,
+              "end": 112,
+              "character_id": "романов"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1",
+            "2"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.7333333333333333,
+            "b3_f1": 0.846153846153846,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 5,
+            "pred": 5,
+            "tp": 5,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Александр Романов",
+              "start": 0,
+              "end": 17,
+              "character_id": 0,
+              "canonical_name": "Александр Романов"
+            },
+            {
+              "text": "Романов",
+              "start": 105,
+              "end": 112,
+              "character_id": 0,
+              "canonical_name": "Александр Романов"
+            },
+            {
+              "text": "Александрой Никитиной",
+              "start": 33,
+              "end": 54,
+              "character_id": 1,
+              "canonical_name": "Александра Никитина"
+            },
+            {
+              "text": "Никитина",
+              "start": 62,
+              "end": 70,
+              "character_id": 1,
+              "canonical_name": "Александра Никитина"
+            },
+            {
+              "text": "Саша",
+              "start": 77,
+              "end": 81,
+              "character_id": 2,
+              "canonical_name": "Саша"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1"
+          ],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "12",
+      "topic": "Иностранные имена",
+      "text": "Шерлок Холмс открыл дверь. Джон Ватсон вошёл следом. Холмс показал Ватсону записку. Джон прочитал её вслух, а Шерлок молча слушал.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Шерлок Холмс",
+          "start": 0,
+          "end": 12
+        },
+        {
+          "character_id": "2",
+          "text": "Джон Ватсон",
+          "start": 27,
+          "end": 38
+        },
+        {
+          "character_id": "1",
+          "text": "Холмс",
+          "start": 53,
+          "end": 58
+        },
+        {
+          "character_id": "2",
+          "text": "Ватсону",
+          "start": 67,
+          "end": 74
+        },
+        {
+          "character_id": "2",
+          "text": "Джон",
+          "start": 84,
+          "end": 88
+        },
+        {
+          "character_id": "1",
+          "text": "Шерлок",
+          "start": 110,
+          "end": 116
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Шерлок Холмс",
+              "start": 0,
+              "end": 12,
+              "character_id": "шерлок холмс"
+            },
+            {
+              "text": "Джон Ватсон",
+              "start": 27,
+              "end": 38,
+              "character_id": "джон ватсон"
+            },
+            {
+              "text": "Холмс",
+              "start": 53,
+              "end": 58,
+              "character_id": "холмс"
+            },
+            {
+              "text": "Ватсону",
+              "start": 67,
+              "end": 74,
+              "character_id": "ватсону"
+            },
+            {
+              "text": "Джон",
+              "start": 84,
+              "end": 88,
+              "character_id": "джон"
+            },
+            {
+              "text": "Шерлок",
+              "start": 110,
+              "end": 116,
+              "character_id": "шерлок"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Шерлок Холмс",
+              "start": 0,
+              "end": 12,
+              "character_id": "шерлок холмс"
+            },
+            {
+              "text": "Джон Ватсон",
+              "start": 27,
+              "end": 38,
+              "character_id": "джон ватсон"
+            },
+            {
+              "text": "Холмс",
+              "start": 53,
+              "end": 58,
+              "character_id": "холмс"
+            },
+            {
+              "text": "Ватсону",
+              "start": 67,
+              "end": 74,
+              "character_id": "ватсон"
+            },
+            {
+              "text": "Джон",
+              "start": 84,
+              "end": 88,
+              "character_id": "джон"
+            },
+            {
+              "text": "Шерлок",
+              "start": 110,
+              "end": 116,
+              "character_id": "шерлок"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 1.0,
+            "b3_f1": 1.0,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Джон Ватсон",
+              "start": 27,
+              "end": 38,
+              "character_id": 0,
+              "canonical_name": "Джон Ватсон"
+            },
+            {
+              "text": "Ватсону",
+              "start": 67,
+              "end": 74,
+              "character_id": 0,
+              "canonical_name": "Джон Ватсон"
+            },
+            {
+              "text": "Джон",
+              "start": 84,
+              "end": 88,
+              "character_id": 0,
+              "canonical_name": "Джон Ватсон"
+            },
+            {
+              "text": "Шерлок Холмс",
+              "start": 0,
+              "end": 12,
+              "character_id": 1,
+              "canonical_name": "Шерлок Холмс"
+            },
+            {
+              "text": "Холмс",
+              "start": 53,
+              "end": 58,
+              "character_id": 1,
+              "canonical_name": "Шерлок Холмс"
+            },
+            {
+              "text": "Шерлок",
+              "start": 110,
+              "end": 116,
+              "character_id": 1,
+              "canonical_name": "Шерлок Холмс"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "13",
+      "topic": "Географические названия и организация",
+      "text": "Андрей Крылов приехал в Москву из Казани. В МГУ Крылов встретил Ольгу Ларину. Ларина предложила Андрею прогуляться по Арбату.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Андрей Крылов",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "character_id": "1",
+          "text": "Крылов",
+          "start": 48,
+          "end": 54
+        },
+        {
+          "character_id": "2",
+          "text": "Ольгу Ларину",
+          "start": 64,
+          "end": 76
+        },
+        {
+          "character_id": "2",
+          "text": "Ларина",
+          "start": 78,
+          "end": 84
+        },
+        {
+          "character_id": "1",
+          "text": "Андрею",
+          "start": 96,
+          "end": 102
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.4,
+            "b3_f1": 0.5714285714285715,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 5,
+            "pred": 5,
+            "tp": 5,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Андрей Крылов",
+              "start": 0,
+              "end": 13,
+              "character_id": "андрей крылов"
+            },
+            {
+              "text": "Крылов",
+              "start": 48,
+              "end": 54,
+              "character_id": "крылов"
+            },
+            {
+              "text": "Ольгу Ларину",
+              "start": 64,
+              "end": 76,
+              "character_id": "ольгу ларину"
+            },
+            {
+              "text": "Ларина",
+              "start": 78,
+              "end": 84,
+              "character_id": "ларина"
+            },
+            {
+              "text": "Андрею",
+              "start": 96,
+              "end": 102,
+              "character_id": "андрею"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.4,
+            "b3_f1": 0.5714285714285715,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 5,
+            "pred": 5,
+            "tp": 5,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Андрей Крылов",
+              "start": 0,
+              "end": 13,
+              "character_id": "андрей крылов"
+            },
+            {
+              "text": "Крылов",
+              "start": 48,
+              "end": 54,
+              "character_id": "крылов"
+            },
+            {
+              "text": "Ольгу Ларину",
+              "start": 64,
+              "end": 76,
+              "character_id": "ольга ларину"
+            },
+            {
+              "text": "Ларина",
+              "start": 78,
+              "end": 84,
+              "character_id": "ларина"
+            },
+            {
+              "text": "Андрею",
+              "start": 96,
+              "end": 102,
+              "character_id": "андрей"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 1.0,
+            "b3_f1": 1.0,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 5,
+            "pred": 5,
+            "tp": 5,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Андрей Крылов",
+              "start": 0,
+              "end": 13,
+              "character_id": 0,
+              "canonical_name": "Андрей Крылов"
+            },
+            {
+              "text": "Крылов",
+              "start": 48,
+              "end": 54,
+              "character_id": 0,
+              "canonical_name": "Андрей Крылов"
+            },
+            {
+              "text": "Андрею",
+              "start": 96,
+              "end": 102,
+              "character_id": 0,
+              "canonical_name": "Андрей Крылов"
+            },
+            {
+              "text": "Ольгу Ларину",
+              "start": 64,
+              "end": 76,
+              "character_id": 1,
+              "canonical_name": "Ольга Ларина"
+            },
+            {
+              "text": "Ларина",
+              "start": 78,
+              "end": 84,
+              "character_id": 1,
+              "canonical_name": "Ольга Ларина"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "14",
+      "topic": "Без именных упоминаний",
+      "text": "На рассвете дождь прекратился. На пустой дороге стояла телега. Ветер качал ветви деревьев, а вдали шумела река.",
+      "gold": [],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": null,
+            "b3_recall": null,
+            "b3_f1": null,
+            "mention_precision": null,
+            "mention_recall": null,
+            "mention_f1": null,
+            "gold": 0,
+            "pred": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": null,
+            "b3_recall": null,
+            "b3_f1": null,
+            "mention_precision": null,
+            "mention_recall": null,
+            "mention_f1": null,
+            "gold": 0,
+            "pred": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": null,
+            "b3_recall": null,
+            "b3_f1": null,
+            "mention_precision": null,
+            "mention_recall": null,
+            "mention_f1": null,
+            "gold": 0,
+            "pred": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "15",
+      "topic": "Три персонажа, повторная встречаемость",
+      "text": "Виктор Егоров встретил Ирину Павлову. Егоров и Павлова позвали Бориса Котова. Котов остался разговаривать с Ириной. Позже Виктор вернулся к Борису.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Виктор Егоров",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "character_id": "2",
+          "text": "Ирину Павлову",
+          "start": 23,
+          "end": 36
+        },
+        {
+          "character_id": "1",
+          "text": "Егоров",
+          "start": 38,
+          "end": 44
+        },
+        {
+          "character_id": "2",
+          "text": "Павлова",
+          "start": 47,
+          "end": 54
+        },
+        {
+          "character_id": "3",
+          "text": "Бориса Котова",
+          "start": 63,
+          "end": 76
+        },
+        {
+          "character_id": "3",
+          "text": "Котов",
+          "start": 78,
+          "end": 83
+        },
+        {
+          "character_id": "2",
+          "text": "Ириной",
+          "start": 108,
+          "end": 114
+        },
+        {
+          "character_id": "1",
+          "text": "Виктор",
+          "start": 122,
+          "end": 128
+        },
+        {
+          "character_id": "3",
+          "text": "Борису",
+          "start": 140,
+          "end": 146
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 9,
+            "pred": 9,
+            "tp": 9,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Виктор Егоров",
+              "start": 0,
+              "end": 13,
+              "character_id": "виктор егоров"
+            },
+            {
+              "text": "Ирину Павлову",
+              "start": 23,
+              "end": 36,
+              "character_id": "ирину павлову"
+            },
+            {
+              "text": "Егоров",
+              "start": 38,
+              "end": 44,
+              "character_id": "егоров"
+            },
+            {
+              "text": "Павлова",
+              "start": 47,
+              "end": 54,
+              "character_id": "павлова"
+            },
+            {
+              "text": "Бориса Котова",
+              "start": 63,
+              "end": 76,
+              "character_id": "бориса котова"
+            },
+            {
+              "text": "Котов",
+              "start": 78,
+              "end": 83,
+              "character_id": "котов"
+            },
+            {
+              "text": "Ириной",
+              "start": 108,
+              "end": 114,
+              "character_id": "ириной"
+            },
+            {
+              "text": "Виктор",
+              "start": 122,
+              "end": 128,
+              "character_id": "виктор"
+            },
+            {
+              "text": "Борису",
+              "start": 140,
+              "end": 146,
+              "character_id": "борису"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "3",
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 9,
+            "pred": 9,
+            "tp": 9,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Виктор Егоров",
+              "start": 0,
+              "end": 13,
+              "character_id": "виктор егоров"
+            },
+            {
+              "text": "Ирину Павлову",
+              "start": 23,
+              "end": 36,
+              "character_id": "ирина павлову"
+            },
+            {
+              "text": "Егоров",
+              "start": 38,
+              "end": 44,
+              "character_id": "егоров"
+            },
+            {
+              "text": "Павлова",
+              "start": 47,
+              "end": 54,
+              "character_id": "павлов"
+            },
+            {
+              "text": "Бориса Котова",
+              "start": 63,
+              "end": 76,
+              "character_id": "борис котов"
+            },
+            {
+              "text": "Котов",
+              "start": 78,
+              "end": 83,
+              "character_id": "котов"
+            },
+            {
+              "text": "Ириной",
+              "start": 108,
+              "end": 114,
+              "character_id": "ирина"
+            },
+            {
+              "text": "Виктор",
+              "start": 122,
+              "end": 128,
+              "character_id": "виктор"
+            },
+            {
+              "text": "Борису",
+              "start": 140,
+              "end": 146,
+              "character_id": "борис"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "3",
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.8518518518518519,
+            "b3_f1": 0.92,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 9,
+            "pred": 9,
+            "tp": 9,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Бориса Котова",
+              "start": 63,
+              "end": 76,
+              "character_id": 0,
+              "canonical_name": "Борис Котов"
+            },
+            {
+              "text": "Котов",
+              "start": 78,
+              "end": 83,
+              "character_id": 0,
+              "canonical_name": "Борис Котов"
+            },
+            {
+              "text": "Борису",
+              "start": 140,
+              "end": 146,
+              "character_id": 0,
+              "canonical_name": "Борис Котов"
+            },
+            {
+              "text": "Виктор Егоров",
+              "start": 0,
+              "end": 13,
+              "character_id": 1,
+              "canonical_name": "Виктор Егоров"
+            },
+            {
+              "text": "Егоров",
+              "start": 38,
+              "end": 44,
+              "character_id": 1,
+              "canonical_name": "Виктор Егоров"
+            },
+            {
+              "text": "Виктор",
+              "start": 122,
+              "end": 128,
+              "character_id": 1,
+              "canonical_name": "Виктор Егоров"
+            },
+            {
+              "text": "Ирину Павлову",
+              "start": 23,
+              "end": 36,
+              "character_id": 2,
+              "canonical_name": "Ирина Павлова"
+            },
+            {
+              "text": "Ириной",
+              "start": 108,
+              "end": 114,
+              "character_id": 2,
+              "canonical_name": "Ирина Павлова"
+            },
+            {
+              "text": "Павлова",
+              "start": 47,
+              "end": 54,
+              "character_id": 3,
+              "canonical_name": "Павлов"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "2"
+          ],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "16",
+      "topic": "Составные имена и отчества в косвенном падеже",
+      "text": "Анна Сергеевна Воронцова получила письмо от Михаила Ивановича. Михаил Иванович попросил Анну Сергеевну приехать завтра. Воронцова ответила Михаилу Ивановичу вечером.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Анна Сергеевна Воронцова",
+          "start": 0,
+          "end": 24
+        },
+        {
+          "character_id": "2",
+          "text": "Михаила Ивановича",
+          "start": 44,
+          "end": 61
+        },
+        {
+          "character_id": "2",
+          "text": "Михаил Иванович",
+          "start": 63,
+          "end": 78
+        },
+        {
+          "character_id": "1",
+          "text": "Анну Сергеевну",
+          "start": 88,
+          "end": 102
+        },
+        {
+          "character_id": "1",
+          "text": "Воронцова",
+          "start": 120,
+          "end": 129
+        },
+        {
+          "character_id": "2",
+          "text": "Михаилу Ивановичу",
+          "start": 139,
+          "end": 156
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.3333333333333333,
+            "b3_f1": 0.5,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Анна Сергеевна Воронцова",
+              "start": 0,
+              "end": 24,
+              "character_id": "анна сергеевна воронцова"
+            },
+            {
+              "text": "Михаила Ивановича",
+              "start": 44,
+              "end": 61,
+              "character_id": "михаила ивановича"
+            },
+            {
+              "text": "Михаил Иванович",
+              "start": 63,
+              "end": 78,
+              "character_id": "михаил иванович"
+            },
+            {
+              "text": "Анну Сергеевну",
+              "start": 88,
+              "end": 102,
+              "character_id": "анну сергеевну"
+            },
+            {
+              "text": "Воронцова",
+              "start": 120,
+              "end": 129,
+              "character_id": "воронцова"
+            },
+            {
+              "text": "Михаилу Ивановичу",
+              "start": 139,
+              "end": 156,
+              "character_id": "михаилу ивановичу"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1",
+            "2"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.6666666666666666,
+            "b3_f1": 0.8,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Анна Сергеевна Воронцова",
+              "start": 0,
+              "end": 24,
+              "character_id": "анна сергеевна воронцова"
+            },
+            {
+              "text": "Михаила Ивановича",
+              "start": 44,
+              "end": 61,
+              "character_id": "михаил иванович"
+            },
+            {
+              "text": "Михаил Иванович",
+              "start": 63,
+              "end": 78,
+              "character_id": "михаил иванович"
+            },
+            {
+              "text": "Анну Сергеевну",
+              "start": 88,
+              "end": 102,
+              "character_id": "анна сергеевну"
+            },
+            {
+              "text": "Воронцова",
+              "start": 120,
+              "end": 129,
+              "character_id": "воронцова"
+            },
+            {
+              "text": "Михаилу Ивановичу",
+              "start": 139,
+              "end": 156,
+              "character_id": "михаил иванович"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.7777777777777778,
+            "b3_f1": 0.8750000000000001,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 6,
+            "pred": 6,
+            "tp": 6,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Михаила Ивановича",
+              "start": 44,
+              "end": 61,
+              "character_id": 0,
+              "canonical_name": "Михаил Иванович"
+            },
+            {
+              "text": "Михаил Иванович",
+              "start": 63,
+              "end": 78,
+              "character_id": 0,
+              "canonical_name": "Михаил Иванович"
+            },
+            {
+              "text": "Михаилу Ивановичу",
+              "start": 139,
+              "end": 156,
+              "character_id": 0,
+              "canonical_name": "Михаил Иванович"
+            },
+            {
+              "text": "Анна Сергеевна Воронцова",
+              "start": 0,
+              "end": 24,
+              "character_id": 1,
+              "canonical_name": "Анна Сергеевна Воронцова"
+            },
+            {
+              "text": "Воронцова",
+              "start": 120,
+              "end": 129,
+              "character_id": 1,
+              "canonical_name": "Анна Сергеевна Воронцова"
+            },
+            {
+              "text": "Анну Сергеевну",
+              "start": 88,
+              "end": 102,
+              "character_id": 2,
+              "canonical_name": "Анна Сергеевну"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [
+            "1"
+          ],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "17",
+      "topic": "Омонимия имени и обычного слова",
+      "text": "Роза Белова принесла Льву Орлову цветы. Роза в букете оказалась белой. Лев поставил вазу на стол. В книге был нарисован лев. Белова улыбнулась Орлову.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Роза Белова",
+          "start": 0,
+          "end": 11
+        },
+        {
+          "character_id": "2",
+          "text": "Льву Орлову",
+          "start": 21,
+          "end": 32
+        },
+        {
+          "character_id": "2",
+          "text": "Лев",
+          "start": 71,
+          "end": 74
+        },
+        {
+          "character_id": "1",
+          "text": "Белова",
+          "start": 125,
+          "end": 131
+        },
+        {
+          "character_id": "2",
+          "text": "Орлову",
+          "start": 143,
+          "end": 149
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 0.8333333333333334,
+            "b3_recall": 0.4,
+            "b3_f1": 0.5405405405405406,
+            "mention_precision": 0.8333333333333334,
+            "mention_recall": 1.0,
+            "mention_f1": 0.9090909090909091,
+            "gold": 5,
+            "pred": 6,
+            "tp": 5,
+            "fp": 1,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Роза Белова",
+              "start": 0,
+              "end": 11,
+              "character_id": "роза белова"
+            },
+            {
+              "text": "Льву Орлову",
+              "start": 21,
+              "end": 32,
+              "character_id": "льву орлову"
+            },
+            {
+              "text": "Роза",
+              "start": 40,
+              "end": 44,
+              "character_id": "роза"
+            },
+            {
+              "text": "Лев",
+              "start": 71,
+              "end": 74,
+              "character_id": "лев"
+            },
+            {
+              "text": "Белова",
+              "start": 125,
+              "end": 131,
+              "character_id": "белова"
+            },
+            {
+              "text": "Орлову",
+              "start": 143,
+              "end": 149,
+              "character_id": "орлову"
+            }
+          ],
+          "missed": [],
+          "spurious": [
+            {
+              "start": 40,
+              "end": 44,
+              "text": "Роза",
+              "character_id": "роза"
+            }
+          ],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 0.8333333333333334,
+            "b3_recall": 0.4,
+            "b3_f1": 0.5405405405405406,
+            "mention_precision": 0.8333333333333334,
+            "mention_recall": 1.0,
+            "mention_f1": 0.9090909090909091,
+            "gold": 5,
+            "pred": 6,
+            "tp": 5,
+            "fp": 1,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Роза Белова",
+              "start": 0,
+              "end": 11,
+              "character_id": "роза белов"
+            },
+            {
+              "text": "Льву Орлову",
+              "start": 21,
+              "end": 32,
+              "character_id": "лев орлов"
+            },
+            {
+              "text": "Роза",
+              "start": 40,
+              "end": 44,
+              "character_id": "роза"
+            },
+            {
+              "text": "Лев",
+              "start": 71,
+              "end": 74,
+              "character_id": "лев"
+            },
+            {
+              "text": "Белова",
+              "start": 125,
+              "end": 131,
+              "character_id": "белов"
+            },
+            {
+              "text": "Орлову",
+              "start": 143,
+              "end": 149,
+              "character_id": "орлов"
+            }
+          ],
+          "missed": [],
+          "spurious": [
+            {
+              "start": 40,
+              "end": 44,
+              "text": "Роза",
+              "character_id": "роза"
+            }
+          ],
+          "split_gold_clusters": [
+            "2",
+            "1"
+          ],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 0.75,
+            "b3_recall": 0.8,
+            "b3_f1": 0.7741935483870969,
+            "mention_precision": 0.8333333333333334,
+            "mention_recall": 1.0,
+            "mention_f1": 0.9090909090909091,
+            "gold": 5,
+            "pred": 6,
+            "tp": 5,
+            "fp": 1,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Льву Орлову",
+              "start": 21,
+              "end": 32,
+              "character_id": 0,
+              "canonical_name": "Лев Орлов"
+            },
+            {
+              "text": "Лев",
+              "start": 71,
+              "end": 74,
+              "character_id": 0,
+              "canonical_name": "Лев Орлов"
+            },
+            {
+              "text": "Орлову",
+              "start": 143,
+              "end": 149,
+              "character_id": 0,
+              "canonical_name": "Лев Орлов"
+            },
+            {
+              "text": "Роза Белова",
+              "start": 0,
+              "end": 11,
+              "character_id": 1,
+              "canonical_name": "Роза Белова"
+            },
+            {
+              "text": "Роза",
+              "start": 40,
+              "end": 44,
+              "character_id": 1,
+              "canonical_name": "Роза Белова"
+            },
+            {
+              "text": "Белова",
+              "start": 125,
+              "end": 131,
+              "character_id": 2,
+              "canonical_name": "Белов"
+            }
+          ],
+          "missed": [],
+          "spurious": [
+            {
+              "start": 40,
+              "end": 44,
+              "text": "Роза",
+              "character_id": 1
+            }
+          ],
+          "split_gold_clusters": [
+            "1"
+          ],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "18",
+      "topic": "Художественный фрагмент: диалог",
+      "text": "— Порфирий! — воскликнул толстый, увидев тонкого. — Ты ли это? — Батюшки! — изумился тонкий. — Миша!",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Порфирий",
+          "start": 2,
+          "end": 10
+        },
+        {
+          "character_id": "2",
+          "text": "Миша",
+          "start": 95,
+          "end": 99
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 1.0,
+            "b3_f1": 1.0,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 2,
+            "pred": 2,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Порфирий",
+              "start": 2,
+              "end": 10,
+              "character_id": "порфирий"
+            },
+            {
+              "text": "Миша",
+              "start": 95,
+              "end": 99,
+              "character_id": "миша"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 1.0,
+            "b3_f1": 1.0,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 2,
+            "pred": 2,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Порфирий",
+              "start": 2,
+              "end": 10,
+              "character_id": "порфирий"
+            },
+            {
+              "text": "Миша",
+              "start": 95,
+              "end": 99,
+              "character_id": "миша"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 1.0,
+            "b3_f1": 1.0,
+            "mention_precision": 1.0,
+            "mention_recall": 1.0,
+            "mention_f1": 1.0,
+            "gold": 2,
+            "pred": 2,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Миша",
+              "start": 95,
+              "end": 99,
+              "character_id": 0,
+              "canonical_name": "Миша"
+            },
+            {
+              "text": "Порфирий",
+              "start": 2,
+              "end": 10,
+              "character_id": 1,
+              "canonical_name": "Порфирий"
+            }
+          ],
+          "missed": [],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "19",
+      "topic": "Художественный фрагмент: фамилии",
+      "text": "Но дойдя уже до первой линии, Раскольников вдруг воротился, поднялся опять к Разумихину",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Раскольников",
+          "start": 30,
+          "end": 42
+        },
+        {
+          "character_id": "2",
+          "text": "Разумихину",
+          "start": 77,
+          "end": 87
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.5,
+            "b3_f1": 0.6666666666666666,
+            "mention_precision": 1.0,
+            "mention_recall": 0.5,
+            "mention_f1": 0.6666666666666666,
+            "gold": 2,
+            "pred": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 1
+          },
+          "predicted": [
+            {
+              "text": "Раскольников",
+              "start": 30,
+              "end": 42,
+              "character_id": "раскольников"
+            }
+          ],
+          "missed": [
+            {
+              "start": 77,
+              "end": 87,
+              "text": "Разумихину",
+              "character_id": "2"
+            }
+          ],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.5,
+            "b3_f1": 0.6666666666666666,
+            "mention_precision": 1.0,
+            "mention_recall": 0.5,
+            "mention_f1": 0.6666666666666666,
+            "gold": 2,
+            "pred": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 1
+          },
+          "predicted": [
+            {
+              "text": "Раскольников",
+              "start": 30,
+              "end": 42,
+              "character_id": "раскольников"
+            }
+          ],
+          "missed": [
+            {
+              "start": 77,
+              "end": 87,
+              "text": "Разумихину",
+              "character_id": "2"
+            }
+          ],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 1.0,
+            "b3_recall": 0.5,
+            "b3_f1": 0.6666666666666666,
+            "mention_precision": 1.0,
+            "mention_recall": 0.5,
+            "mention_f1": 0.6666666666666666,
+            "gold": 2,
+            "pred": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn": 1
+          },
+          "predicted": [
+            {
+              "text": "Раскольников",
+              "start": 30,
+              "end": 42,
+              "character_id": 0,
+              "canonical_name": "Раскольников"
+            }
+          ],
+          "missed": [
+            {
+              "start": 77,
+              "end": 87,
+              "text": "Разумихину",
+              "character_id": "2"
+            }
+          ],
+          "spurious": [],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        }
+      }
+    },
+    {
+      "id": "20",
+      "topic": "Художественный фрагмент: падежи",
+      "text": "— Гадкая, отвратительная женщина, без сердца, — сказала мать, не могшая забыть, что Кити вышла не за Вронского, а за Левина.",
+      "gold": [
+        {
+          "character_id": "1",
+          "text": "Кити",
+          "start": 84,
+          "end": 88
+        },
+        {
+          "character_id": "2",
+          "text": "Вронского",
+          "start": 101,
+          "end": 110
+        },
+        {
+          "character_id": "3",
+          "text": "Левина",
+          "start": 117,
+          "end": 123
+        }
+      ],
+      "approaches": {
+        "natasha_raw": {
+          "metrics": {
+            "b3_precision": 0.75,
+            "b3_recall": 1.0,
+            "b3_f1": 0.8571428571428571,
+            "mention_precision": 0.75,
+            "mention_recall": 1.0,
+            "mention_f1": 0.8571428571428571,
+            "gold": 3,
+            "pred": 4,
+            "tp": 3,
+            "fp": 1,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Гадкая",
+              "start": 2,
+              "end": 8,
+              "character_id": "гадкая"
+            },
+            {
+              "text": "Кити",
+              "start": 84,
+              "end": 88,
+              "character_id": "кити"
+            },
+            {
+              "text": "Вронского",
+              "start": 101,
+              "end": 110,
+              "character_id": "вронского"
+            },
+            {
+              "text": "Левина",
+              "start": 117,
+              "end": 123,
+              "character_id": "левина"
+            }
+          ],
+          "missed": [],
+          "spurious": [
+            {
+              "start": 2,
+              "end": 8,
+              "text": "Гадкая",
+              "character_id": "гадкая"
+            }
+          ],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        },
+        "baseline": {
+          "metrics": {
+            "b3_precision": 0.75,
+            "b3_recall": 1.0,
+            "b3_f1": 0.8571428571428571,
+            "mention_precision": 0.75,
+            "mention_recall": 1.0,
+            "mention_f1": 0.8571428571428571,
+            "gold": 3,
+            "pred": 4,
+            "tp": 3,
+            "fp": 1,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Гадкая",
+              "start": 2,
+              "end": 8,
+              "character_id": "гадкая"
+            },
+            {
+              "text": "Кити",
+              "start": 84,
+              "end": 88,
+              "character_id": "кити"
+            },
+            {
+              "text": "Вронского",
+              "start": 101,
+              "end": 110,
+              "character_id": "вронский"
+            },
+            {
+              "text": "Левина",
+              "start": 117,
+              "end": 123,
+              "character_id": "левин"
+            }
+          ],
+          "missed": [],
+          "spurious": [
+            {
+              "start": 2,
+              "end": 8,
+              "text": "Гадкая",
+              "character_id": "гадкая"
+            }
+          ],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        },
+        "ours": {
+          "metrics": {
+            "b3_precision": 0.75,
+            "b3_recall": 1.0,
+            "b3_f1": 0.8571428571428571,
+            "mention_precision": 0.75,
+            "mention_recall": 1.0,
+            "mention_f1": 0.8571428571428571,
+            "gold": 3,
+            "pred": 4,
+            "tp": 3,
+            "fp": 1,
+            "fn": 0
+          },
+          "predicted": [
+            {
+              "text": "Вронского",
+              "start": 101,
+              "end": 110,
+              "character_id": 0,
+              "canonical_name": "Вронский"
+            },
+            {
+              "text": "Гадкая",
+              "start": 2,
+              "end": 8,
+              "character_id": 1,
+              "canonical_name": "Гадкая"
+            },
+            {
+              "text": "Кити",
+              "start": 84,
+              "end": 88,
+              "character_id": 2,
+              "canonical_name": "Кити"
+            },
+            {
+              "text": "Левина",
+              "start": 117,
+              "end": 123,
+              "character_id": 3,
+              "canonical_name": "Левин"
+            }
+          ],
+          "missed": [],
+          "spurious": [
+            {
+              "start": 2,
+              "end": 8,
+              "text": "Гадкая",
+              "character_id": 1
+            }
+          ],
+          "split_gold_clusters": [],
+          "merged_pred_clusters": []
+        }
+      }
+    }
+  ]
+}
