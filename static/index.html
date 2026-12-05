@@ -1,1 +1,111 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Карта персонажей</title><link rel="stylesheet" href="/static/style.css"></head><body><header><b>КАРТА / ПЕРСОНАЖЕЙ</b><a href="/docs">Swagger ↗</a></header><main><div class="eyebrow">NLP LAB / Б3</div><h1>Литература<br>в лицах<span>.</span></h1><p>Извлекайте имена героев, исследуйте частотность и связи внутри текста.</p><section><label for="source">01 / Исходный текст</label><textarea id="source" maxlength="30000" placeholder="Вставьте отрывок художественного произведения…"></textarea><div class="actions"><button id="run">Анализировать →</button><button class="secondary" id="example">Пример текста</button><small id="length">0 / 30 000</small></div><p id="status" role="status"></p></section><div id="results" hidden><div class="stats" id="stats"></div><div class="columns"><section><label>02 / Персонажи</label><input id="filter" type="search" placeholder="Поиск персонажа"><div id="characters"></div></section><section><label>03 / Карта связей</label><p class="hint">Размер узла — частотность. Толщина линии — число общих предложений.</p><svg id="graph" viewBox="0 0 700 540" role="img" aria-label="Граф персонажей"></svg><div id="edges"></div></section></div><section><label>04 / JSON</label><div class="actions"><button id="download">Скачать JSON</button><a id="api" target="_blank" rel="noopener">Открыть API ↗</a></div><details><summary>Посмотреть структуру ответа</summary><pre id="json"></pre></details></section></div></main><footer>CHARACTER MAP — учебный NLP-проект</footer><script src="/static/app.js"></script></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Карта персонажей</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <div class="brand-mark">CM</div>
+      <div>
+        <div class="eyebrow">NLP LAB / Б3</div>
+        <b class="brand-name">CHARACTER MAP</b>
+      </div>
+    </div>
+    <a class="docs-link" href="/docs">Swagger ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Анализ художественного текста</div>
+        <h1>Литература<br>в лицах<span>.</span></h1>
+        <p class="lead">
+          Извлекайте имена героев, отслеживайте частотность упоминаний
+          и изучайте связи между персонажами внутри текста.
+        </p>
+
+        <ul class="hero-points">
+          <li>Выделение персонажей</li>
+          <li>Подсчёт упоминаний</li>
+          <li>Визуальная карта связей</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel input-panel">
+      <label for="source">01 / Исходный текст</label>
+      <textarea id="source" maxlength="30000" placeholder="Вставьте отрывок художественного произведения…"></textarea>
+
+      <div class="actions">
+        <button id="run">Анализировать →</button>
+        <button class="secondary" id="example">Пример текста</button>
+        <small id="length">0 / 30 000</small>
+      </div>
+
+      <p id="status" role="status"></p>
+    </section>
+
+    <div id="results" hidden>
+      <div class="stats" id="stats"></div>
+
+      <div class="columns">
+        <section class="panel">
+          <label>02 / Персонажи</label>
+          <input id="filter" type="search" placeholder="Поиск персонажа">
+          <div id="characters"></div>
+        </section>
+
+        <section class="panel graph-panel">
+          <div class="graph-head">
+            <div>
+              <label>03 / Карта связей</label>
+              <p class="hint">
+                Размер узла — частотность. Толщина линии и число на линии —
+                количество общих предложений.
+              </p>
+            </div>
+
+            <div class="legend">
+              <span><i class="legend-dot big"></i> частый герой</span>
+              <span><i class="legend-dot small"></i> редкий герой</span>
+            </div>
+          </div>
+
+          <div class="graph-info" id="graphInfo">
+            Наведите курсор на узел графа, чтобы увидеть детали о персонаже и его связях.
+          </div>
+
+          <svg id="graph" viewBox="0 0 700 540" role="img" aria-label="Граф персонажей"></svg>
+          <div id="edges" class="edges-list"></div>
+        </section>
+      </div>
+
+      <section class="panel">
+        <label>04 / JSON</label>
+        <div class="actions">
+          <button id="download">Скачать JSON</button>
+          <a id="api" target="_blank" rel="noopener">Открыть API ↗</a>
+        </div>
+
+        <details>
+          <summary>Посмотреть структуру ответа</summary>
+          <pre id="json"></pre>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer>CHARACTER MAP — учебный NLP‑проект по анализу литературных персонажей</footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
