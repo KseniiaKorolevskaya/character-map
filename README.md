@@ -30,6 +30,10 @@
 character_map/
 ├── main.py                 # REST API и хранение результатов
 ├── analyzer.py             # NLP-анализ и нормализация
+├── evaluate.py              # Расчёт метрик качества
+├── evaluation_data.json     # Размеченная тестовая выборка
+├── evaluation_results.json  # Подробные результаты оценки
+├── evaluation_results.csv   # Таблица результатов оценки
 ├── merging.py              # Объединение вариантов имён
 ├── graph.py                # Построение графа
 ├── schemas.py              # Pydantic-модели
