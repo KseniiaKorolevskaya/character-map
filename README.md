@@ -27,6 +27,23 @@
 
 Автор раздела отвечает за его содержание, а проверяющий знакомится с ним, проверяет соответствие реализации и подтверждает понимание. Указанные проверяющие назначены по распределению ролей; факт взаимной проверки необходимо подтвердить участникам.
 
+### Материалы проекта
+
+Документы, подготовленные на этапах разработки и итоговой оценки проекта:
+
+| № | Документ |
+|---|---|
+| 01 | [Карточка проекта](docs/project/01_project_card.md) |
+| 02 | [Обзор решений](docs/project/02_solution_review.md) |
+| 03 | [Реестр рисков](docs/project/03_risk_register.md) |
+| 04 | [Контракт API](docs/project/04_api_contract.md) |
+| 05 | [Dataset card](docs/project/05_dataset_card.md) |
+| 06 | [Журнал экспериментов](docs/project/06_experiment_log.md) |
+| 07 | [Анализ ошибок](docs/project/07_error_analysis.md) |
+| 08 | [Model card](docs/project/08_model_card.md) |
+| 09 | [Итоговый отчёт](docs/project/09_final_report.md) |
+| 10 | [Ретроспектива](docs/project/10_retrospective.md) |
+
 ## 2. Постановка
 
 **Автор:** Аксимова Анастасия.  
@@ -315,6 +332,7 @@ character-map/
 │   ├── test_core.py         # Объединение и граф
 │   └── test_names.py        # Регрессионные тесты имён
 ├── docs/screenshots/        # Скриншоты для README
+├── docs/project/            # Документы проекта (10 материалов)
 ├── requirements.txt         # Основные зависимости
 ├── requirements-dev.txt     # Тестовые зависимости
 ├── pytest.ini               # Настройки pytest
